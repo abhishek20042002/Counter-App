@@ -1,0 +1,107 @@
+* {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            border: 2px solid rgb(13, 203, 246);
+            background-color: rgb(23, 7, 41);
+            transition: all 0.5s ease;
+        }
+
+        .container {
+            border: 3px solid rgb(13, 203, 246);
+            height: 88vh;
+            width: 65vh;
+            margin: 40px auto;
+            border-radius: 15px;
+            background-color: rgb(49, 8, 87);
+            transition: all 0.5s ease;
+        }
+
+        .box {
+            margin: 20px auto;
+            border: 3px solid rgb(13, 203, 246);
+            height: 40vh;
+            width: 60vh;
+            border-radius: 15px;
+            background-color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 150px;
+            overflow: hidden;
+        }
+
+        .buttons {
+            border: 3px solid rgb(13, 203, 246);
+            height: 100px;
+            margin: 40px;
+            display: flex;
+            justify-content: space-around;
+            border-radius: 15px;
+            background-color: rgb(67, 46, 131);
+        }
+
+        #btn2 {
+            width: 11vw;
+
+        }
+
+        #btn1,
+        #btn2 {
+            border-radius: 50px;
+            height: 70px;
+            width: 70px;
+            margin: 15px auto;
+            border: 3px solid rgb(13, 203, 246);
+
+        }
+
+        #btn1:hover,
+        #btn2:hover {
+            background-color: black;
+            color: white;
+            transition: all 0.3s ease-in;
+            background-color: rgb(49, 8, 87);
+        }
+
+        .effect {
+            border: 3px solid rgb(13, 203, 246);
+            height: 100px;
+            margin: 40px;
+            display: flex;
+            justify-content: space-around;
+            border-radius: 15px;
+            background-color: rgb(67, 46, 131);
+        }
+
+        #eff1 {
+            width: 19vw;
+        }
+
+        #eff1,
+        #eff2 {
+            border-radius: 10px;
+            height: 70px;
+            margin: 15px auto;
+            width: 100px;
+            border: 3px solid rgb(13, 203, 246);
+        }
+
+        #eff1:hover,
+        #eff2:hover {
+            background-color: rgb(49, 8, 87);
+            color: white;
+            transition: all 0.3s ease-in;
+        }
+
+
+        .dark {
+            background-color: rgb(2, 90, 90);
+        }
+
+        .dark .container {
+            background-color: aqua;
+        }
